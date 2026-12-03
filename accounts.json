@@ -152,5 +152,13 @@
     "createdAt": "2026-11-27T14:14:27.183Z",
     "pairId": "D43E67268611254F",
     "lastSend": 1795883789870
+  },
+  {
+    "username": "zeed",
+    "password": "zeed1",
+    "role": "member",
+    "expiredDate": "2026-12-05",
+    "createdBy": "Nxraaaaaaa",
+    "createdAt": "2026-12-03T13:25:48.548Z"
   }
 ]
